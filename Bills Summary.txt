@@ -1,0 +1,9 @@
+80028586883-Consumed 460 units-self-Bill Issue Date 17th of Every Month -INR 520 23 OCT
+80028842278-Consumed 287 Units-Rented top floor-Bill Issue Date 8th 0r 16th of Every Month-INR 875 20 oct
+80028521468-Consumed 352 units-rented back-Bill Issue Date 17th of Every Month-INR 183 20 OCT
+80034626913-Consumed 726 Units-Bijipur-Bill Issue Date 1st or 2nd  of Every Month-INR no dues
+
+
+https://portal.tpcentralodisha.com:4114/tpcodl-bill-view/viewConsumerDetails
+
+
